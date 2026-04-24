@@ -1,0 +1,9 @@
+CMakeFiles/
+CMakeCache.txt
+code
+*.out
+*.o
+.vscode/
+.idea/
+cmake_install.cmake
+Makefile.bak
